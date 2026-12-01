@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% unless page.url == "/" %} | Minesweeper SE{% endunless %}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/minesweeper-se.png' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">Minesweeper SE</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/PRIVACY_POLICY.html' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/terms.html' | relative_url }}">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="content">
+    {{ content }}
+  </main>
+  <footer class="shell site-footer">
+    <span>Published by RSTSLV</span>
+    <a href="mailto:rostysla@gmail.com">Contact support</a>
+  </footer>
+</body>
+</html>

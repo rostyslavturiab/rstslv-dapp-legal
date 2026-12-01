@@ -1,60 +1,31 @@
-Privacy Policy
+---
+layout: default
+title: Privacy Policy
+description: How Minesweeper SE handles gameplay data, wallet authorization, and Solana transactions.
+permalink: /PRIVACY_POLICY.html
+---
+# Privacy Policy
 
-Last updated: 2026-03-17
+**Last updated December 1, 2026**
 
-Seeker Minesweeper ("the App") respects your privacy.
+This policy explains how RSTSLV handles information in Minesweeper SE and on this website.
 
-1. Data We Process
+## Gameplay and device storage
 
-- Wallet public key (when you connect a Solana wallet).
-- On-chain transaction metadata related to your actions (for example daily
-  check-ins or optional in-app SOL payments).
-- Local gameplay data stored on your device, such as settings, streaks,
-  hints balance, and game history.
+The app stores settings, game history, win streaks, hint balance and the last check-in time on your device. There is no RSTSLV account or hosted gameplay profile. The app does not serve ads or use advertising identifiers.
 
-2. Local Storage
+## Wallet connection
 
-The App stores gameplay and preference data locally on your device using local
-storage mechanisms. This data is used to provide core game features and is not
-uploaded to our servers by default.
+If you connect a Solana wallet, the app stores the selected public address and the wallet's authorization token on your device so it can restore the connection. Your seed phrase and private keys stay in your wallet. Clear the saved connection with **Disconnect** in the game menu. Android's app storage settings let you clear the app's local data, including gameplay records and unused hints.
 
-3. Blockchain Data
+## Transactions and service providers
 
-If you use wallet and on-chain features, transaction records are written to
-the Solana blockchain, which is public and immutable by design.
+If you approve a daily check-in or hint purchase, your wallet sends a Solana transaction. Public blockchain records can include the wallet address, transfer amount, recipient and transaction signature. Anyone can view public records, and clearing app data does not remove them.
 
-4. Third-Party Services
+The app uses Solana RPC infrastructure for transaction preparation and CoinGecko to fetch the SOL/USD price. These services may receive standard network information, such as your IP address. The price request does not include your wallet address. Your wallet provider handles authorization and signing under its own privacy terms.
 
-The App may use third-party infrastructure providers (for example Solana RPC
-providers and ecosystem tooling) to enable network functionality.
+## Website and support
 
-5. Advertising, Ad Identifiers, and Ad Providers
+This site is hosted on GitHub Pages. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) describes how GitHub handles information from site visitors. If you email support, RSTSLV uses your email address and message to respond to your request.
 
-The App may display ads via third-party ad networks, including Google AdMob.
-These providers may process advertising identifiers from your device (for
-example Android Advertising ID) and limited technical data (such as device
-type, app/session metadata, and ad interaction events) to deliver, measure,
-and improve ads, including personalized or non-personalized ads depending on
-your device/account settings and applicable law.
-
-Learn more:
-- Google AdMob: https://admob.google.com/
-- Google Privacy & Terms: https://policies.google.com/privacy
-- Google ad settings: https://adssettings.google.com/
-
-6. Data Sharing
-
-We do not sell your personal data. We do not operate a central user database
-for gameplay profiles in this version of the App.
-
-7. Your Choices
-
-- You can use core gameplay features without wallet interaction.
-- You can disconnect wallet usage by not initiating wallet actions.
-- You can clear local app data via device settings.
-- You can limit ad personalization in your device or Google account settings.
-
-8. Contact
-
-If you have privacy questions, contact:
-rostyslav777.x@gmail.com
+For questions about this policy or privacy requests, email [rostysla@gmail.com](mailto:rostysla@gmail.com).

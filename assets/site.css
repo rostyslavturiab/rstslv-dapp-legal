@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+  color: #eef3ff;
+  background: #171f30;
+  font-family: system-ui, sans-serif;
+  font-size: 100%;
+  line-height: 1.65;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #a7d4ff; text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid #77e1a9; outline-offset: 0.25rem; }
+.shell { width: min(100% - 2.5rem, 49rem); margin-inline: auto; }
+.site-header { border-bottom: 1px solid #42506b; }
+.header-inner, .site-footer { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; padding-block: 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.15rem; }
+.brand { font-weight: 750; color: inherit; }
+main { padding-block: clamp(2rem, 7vw, 4rem); }
+h1, h2 { line-height: 1.16; }
+h1 { font-size: clamp(2.3rem, 7vw, 4rem); margin: 0 0 1rem; letter-spacing: -0.035em; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.6rem; }
+p { margin: 0 0 1rem; max-width: 65ch; }
+.lead { color: #a7edbe; font-size: 1.3rem; font-weight: 650; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(8rem, 14rem); gap: 2rem; align-items: center; }
+.intro img { display: block; height: auto; max-width: 100%; border-radius: 1.5rem; }
+.wallet-info { margin-top: 1rem; }
+.site-footer { border-top: 1px solid #42506b; color: #c6d1e4; }
+.skip-link { position: absolute; inset-inline-start: 1rem; top: -5rem; padding: 0.5rem; background: #171f30; }
+.skip-link:focus { top: 0.5rem; }
+
+@media (max-width: 34rem) {
+  .intro { grid-template-columns: 1fr; }
+  .intro img { grid-row: 1; width: 9rem; }
+}
