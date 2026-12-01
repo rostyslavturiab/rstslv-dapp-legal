@@ -28,4 +28,4 @@ The app uses Solana RPC infrastructure for transaction preparation and CoinGecko
 
 This site is hosted on GitHub Pages. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) describes how GitHub handles information from site visitors. If you email support, RSTSLV uses your email address and message to respond to your request.
 
-For questions about this policy or privacy requests, email [rostysla@gmail.com](mailto:rostysla@gmail.com).
+For questions about this policy or privacy requests, email [rostyslav777x@gmail.com](mailto:rostyslav777x@gmail.com).

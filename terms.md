@@ -22,4 +22,4 @@ A confirmed Solana transaction cannot be canceled through the app. If you see an
 
 ## Support and consumer rights
 
-For help with the game or a purchase, email [rostysla@gmail.com](mailto:rostysla@gmail.com). These terms do not limit any rights you have under applicable consumer law. Information about how the game handles data is available in the [Privacy Policy](PRIVACY_POLICY.html).
+For help with the game or a purchase, email [rostyslav777x@gmail.com](mailto:rostyslav777x@gmail.com). These terms do not limit any rights you have under applicable consumer law. Information about how the game handles data is available in the [Privacy Policy](PRIVACY_POLICY.html).
